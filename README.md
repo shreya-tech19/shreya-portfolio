@@ -1,27 +1,57 @@
-# Shreya Yadav — Enhanced Portfolio
+# Shreya Yadav — Personal Portfolio
 
-Desktop-focused personal portfolio using HTML5, CSS3 and vanilla JavaScript.
+A personal portfolio website showcasing my background, technical skills, academic projects, education and contact information.
 
-## Run
-1. Extract this ZIP.
-2. Open the folder in VS Code.
-3. Open `index.html` with Live Server (or directly in a browser).
+## Built With
 
-No npm installation or build process is needed.
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts
+- Lucide Icons
 
-## Structure
-- `index.html` — semantic page content
-- `assets/css/style.css` — desktop styling and layout
-- `assets/js/script.js` — menu, scroll progress, reveal effects, form validation and copy-email interaction
+## Features
 
-## Personalise before publishing/submitting
-- Contact email is set to `yadavshreya8796@gmail.com` in `index.html` and `assets/js/script.js`.
-- Replace the hero initials block with a real profile photo if you want to use one.
-- Add real LinkedIn and GitHub URLs to the social links.
-- Add actual repository/demo links and genuine project screenshots when available.
-- Include only real work experience and achievements.
+- Modern dark-themed design
+- About Me and Technical Skills sections
+- Academic and personal project showcase
+- Education and certification details
+- LinkedIn, GitHub and email links
+- Mobile navigation menu
+- Scroll reveal animations
+- Contact form with email application integration
 
-## Contact form
-The form validates input. Once the email placeholder is replaced, it opens the visitor's configured email app using `mailto:`. It does not submit to a server. For automatic message collection, connect a backend or form service.
+## Run Locally
 
-Google Fonts and Lucide icons are loaded from CDNs and require internet access.
+1. Clone or download this repository.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` using Live Server.
+4. Alternatively, open `index.html` directly in your browser.
+
+No npm installation or build process is required.
+
+## Project Structure
+
+```text
+Shreya_Portfolio_Pro/
+│
+├── index.html
+├── README.md
+└── assets/
+    ├── css/
+    │   └── style.css
+    └── js/
+        └── script.js
+```
+
+## Contact
+
+**Shreya Yadav**
+
+- Email: yadavshreya8796@gmail.com
+- LinkedIn: https://www.linkedin.com/in/shreya-yadav-5259b2373/
+- GitHub: https://github.com/shreya-tech19
+
+---
+
+Created as part of my journey in Information Technology and software development.
